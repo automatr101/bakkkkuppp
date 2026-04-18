@@ -1,0 +1,6 @@
+note: all these prompts are blocks of messages
+
+some configs:
+
+stop seq:
+<|user|> <|bot|> <|context_request|> <|endoftext|> <|end_of_turn|>
